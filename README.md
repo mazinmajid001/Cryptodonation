@@ -1,0 +1,2 @@
+# Cryptodonation
+Pls donate crypto
